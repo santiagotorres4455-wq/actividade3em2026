@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <title>Formas Geométricas no Canvas</title>
+    <style>
+        canvas {
+            border: 2px solid #333;
+            background-color: #f0f0f0;
+        }
+    </style>
+</head>
+<body>
+
+    <canvas id="meuCanvas" width="800" height="400"></canvas>
+
+    <script>
+        const canvas = document.getElementById('meuCanvas');
+        const ctx = canvas.getContext('2d');
+
+            
+    
+ // Amarillo (mitad superior)
+ctx.fillStyle = "yellow";
+ctx.fillRect(0, 0, 800, 200);
+
+// Azul
+ctx.fillStyle = "blue";
+ctx.fillRect(0, 200, 800, 100);
+
+// Rojo
+ctx.fillStyle = "red";
+ctx.fillRect(0, 300, 800, 100);
+
+    </script>
+</body>
+</html>
